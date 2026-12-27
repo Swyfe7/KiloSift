@@ -111,5 +111,5 @@ KiloSift/
 ## Roadmap
 
 - [x] **Phase 1:** Lightweight C++20 CLI with extension-based sorting
-- [ ] **Phase 1.5:** Dry-run preview mode and reversible undo manifest
+- [ ] **Phase 1.5:** Will most likely add a --undo command
 - [ ] **Phase 2:** Desktop GUI port using the Qt Framework (reusing `Core/` without modification)
