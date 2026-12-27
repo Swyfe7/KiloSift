@@ -2,7 +2,7 @@
 
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-blue.svg)](https://isocpp.org/)
 [![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#architecture)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20-lightgrey.svg)](#building-from-source)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20lightgrey.svg)](#building-from-source)
 
 A lightweight, zero-dependency C++20 file organizer that automatically scans a directory, categorizes files by extension, and moves them into clean uppercase subdirectories inside a master folder.
 
