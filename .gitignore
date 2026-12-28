@@ -5,3 +5,5 @@ build-cli/
 *.exe
 *.pdb
 *.apk
+*.o
+*.obj
